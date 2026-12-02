@@ -79,3 +79,12 @@ s57_wolf_deadsea 5g-1RZr14Mc
 s58_wolf_lascaux Y_x8h53Zhdo
 s59_wolf_vasa 6z1UXW9FOgQ
 s60_wolf_chicagofire hoEx9Iku3-I
+s61_wolf_krakatoa UlkhKkKbvvc
+s62_wolf_lamarr f2fClraI-l8
+s63_wolf_curie FltOc5HVQVY
+s64_wolf_apollo13 dRBBJJy9N3o
+s65_wolf_voyager J5Tf6tSUJ0M
+s66_wolf_harrison hRCEk09fga8
+s67_wolf_wowsignal Hd_XoHm31AI
+s68_wolf_pitchdrop Ru_v82-75qc
+s69_wolf_hundredyears zXNefEH_3VA
